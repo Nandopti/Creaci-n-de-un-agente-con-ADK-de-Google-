@@ -1,4 +1,4 @@
-# 🤖 Mi primer agente de IA con Google ADK y Ollama local
+# Mi primer agente de IA con Google ADK y Ollama local
 
 Este es mi primer agente de inteligencia artificial. Lo construí con **Google ADK** (*Agent Development Kit*, kit de desarrollo de agentes) mientras tomaba un curso de creación de agentes en DataCamp, y lo adapté para que **corra por completo en mi computadora**, con un modelo de lenguaje local y sin pagar ninguna API key (clave de acceso a un servicio).
 
